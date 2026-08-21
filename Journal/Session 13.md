@@ -32,7 +32,7 @@ He recommended a tailor, [[Daigo]].
 ---
 ## Splitting Up
 [[Raiden]] and I remained with Genji to guard the star metal in case Toharu attempted anything.
-[[Swordsman]] and [[Takara Hideyoshi]] took the body to the temple.
+[[Shinri Nagasugu]] and [[Takara Hideyoshi]] took the body to the temple.
 After leaving the temple, they went to the guard house.
 
 ---
@@ -47,7 +47,7 @@ He personally accompanied them, along with another guard, back to Genji's forge.
 After returning, Genji and the Jito discussed the star metal.
 Genji believed it could be used to forge a weapon worthy of the **Otama Clan**.
 The Jito decided they should confront [[Toharu]].
-On the way, the Jito asked [[Swordsman]] his name.
+On the way, the Jito asked [[Shinri Nagasugu]] his name.
 As always, he answered that he had no name and was a ronin.
 The Jito told him that when this was over, he should join the guard and earn his name back.
 
@@ -86,7 +86,7 @@ After the Jito departed, the party returned to Genji.
 Genji was pleased, although confused, to learn he effectively now had the larger forge.
 Takara attempted to sell Toharu's cleaver.
 Genji declined, saying he lacked the money until the forge became more successful.
-[[Swordsman]] remained behind briefly to speak privately with Genji.
+[[Shinri Nagasugu]] remained behind briefly to speak privately with Genji.
 
 ---
 ## Daigo's Tailor Shop
@@ -106,7 +106,7 @@ Eduward offered to pay for our clothing if we helped find the Duchess.
 ---
 ## New Clothing
 Raiden was measured for clothing.
-[[Swordsman]] purchased:
+[[Shinri Nagasugu]] purchased:
 - Light blue kimono
 - Matching mask
 I purchased:
@@ -144,7 +144,7 @@ With the wedding approaching, the party decided to investigate the flower glade 
 
 ---
 ## Tracking
-[[Swordsman]] asked Takara to magically locate Sir Oliver.
+[[Shinri Nagasugu]] asked Takara to magically locate Sir Oliver.
 Takara cast the spell.
 He found nothing within the city.
 The party left Hakamoto.
@@ -154,7 +154,7 @@ The party left Hakamoto.
 The glade was located beyond [[Argun]]'s home.
 Upon arrival, Takara discovered Sir Oliver's shield leaning against a tree.
 Moments later, a knight stepped forward.
-He pointed his sword toward [[Swordsman]] before charging.
+He pointed his sword toward [[Shinri Nagasugu]] before charging.
 
 ---
 ## End of Session

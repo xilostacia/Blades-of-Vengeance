@@ -31,8 +31,8 @@ It was now well into the afternoon.
 ---
 ## Bathing
 After returning to the [[Sunflower Inn]] for food:
-- The group (except [[Swordsman]]) went to the **river** to bathe
-- [[Swordsman]] purchased a **private bath**
+- The group (except [[Shinri Nagasugu]]) went to the **river** to bathe
+- [[Shinri Nagasugu]] purchased a **private bath**
 We returned to the inn in the evening and went to sleep.
 
 ---
@@ -49,7 +49,7 @@ I arrived shortly after, passing [[Ishii]] in the hall.
 - I responded: **demons**
 
 Additional participants:
-- [[Swordsman]]
+- [[Shinri Nagasugu]]
 - [[Ishii]]
 
 Outcome:
@@ -88,7 +88,7 @@ Reported:
 - The town is unsafe
 
 Suggested we **leave**.
-[[Swordsman]] refused, stating we are involved.
+[[Shinri Nagasugu]] refused, stating we are involved.
 
 ---
 ## Major Revelation
@@ -129,14 +129,14 @@ Her wounds resembled **wolf attacks more than the bear**.
 - Holy water
 - Silver
 - Bone
-[[Father Kenichi]] provided **holy oil** (paid 20 gold by [[Swordsman]]):
+[[Father Kenichi]] provided **holy oil** (paid 20 gold by [[Shinri Nagasugu]]):
 - Swordsman coated his blade
 - Remaining oil given to me to coat my **kukri**
 
 ---
 ## Chiyo Revisited
 We returned to [[Chiyo]].
-[[Swordsman]] asked:
+[[Shinri Nagasugu]] asked:
 - Did she ever assist in the birth of a child named [[Kairi]]?
 Answer:
 - **No**

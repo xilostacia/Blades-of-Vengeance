@@ -1,4 +1,4 @@
-	**Location:** Forest outside Hakamoto
+**Location:** Forest outside Hakamoto
 
 ---
 # Timeline
@@ -8,7 +8,7 @@ I spotted a glint and found:
 - A single copper coin
 Apparently catching the sunlight at the right angle.
 Meanwhile:
-- [[Swordsman]] found a tapped tree.
+- [[Shinri Nagasugu]] found a tapped tree.
 - [[Raiden]] (natural 20) confidently led the group toward the marked location.
 We followed the river through the bamboo forest.
 
@@ -22,7 +22,7 @@ Using a fallen bamboo stalk, we estimated the river to be approximately:
 
 ---
 ## Raiden Enters the Water
-After discussion, Raiden handed his silk rope to [[Swordsman]] and jumped into the river to search for the fallen stone.
+After discussion, Raiden handed his silk rope to [[Shinri Nagasugu]] and jumped into the river to search for the fallen stone.
 Shortly afterward:
 - Cucumbers floated to the surface.
 
@@ -36,7 +36,7 @@ Instead, I picked up one of the floating objects and realized:
 
 ---
 ## Underwater Combat
-[[Swordsman]] began pulling on the rope, immediately sensing something was wrong.
+[[Shinri Nagasugu]] began pulling on the rope, immediately sensing something was wrong.
 He discovered:
 - The rope had not been cut cleanly
 - It had been **chewed through**

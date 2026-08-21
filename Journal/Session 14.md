@@ -3,7 +3,7 @@
 ---
 # Timeline
 ## The Knight
-The knight immediately attacked [[Swordsman]], swinging several times but failing to land a hit.
+The knight immediately attacked [[Shinri Nagasugu]], swinging several times but failing to land a hit.
 Before the fight escalated, [[Raiden]] and [[Takara Hideyoshi]] managed to calm him and stop the battle.
 
 ---
@@ -19,7 +19,7 @@ None of us recognized what creature could have done it.
 
 ---
 ## Tracks
-[[Swordsman]], [[Raiden]], and I searched the area.
+[[Shinri Nagasugu]], [[Raiden]], and I searched the area.
 I discovered a strange footprint.
 Observations:
 - A foot with two claws.
@@ -30,7 +30,7 @@ We followed the trail.
 ## The Cave
 The tracks led to a nearby cave.
 Inside, the cave was heavily covered in thick silk webbing.
-[[Swordsman]] and I quietly entered to scout before returning for the others.
+[[Shinri Nagasugu]] and I quietly entered to scout before returning for the others.
 Believing the Duchess might still be inside, the group entered together.
 
 ---
@@ -76,7 +76,7 @@ The Duchess was freed.
 
 ---
 ## Revelation
-During the aftermath, [[Swordsman]] revealed a small piece of personal information while talking to the Duchess.
+During the aftermath, [[Shinri Nagasugu]] revealed a small piece of personal information while talking to the Duchess.
 He admitted he is related to a daimyo.
 He did not elaborate further or reveal which family.
 

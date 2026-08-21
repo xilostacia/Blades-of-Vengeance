@@ -10,7 +10,7 @@
 - Engaged by:
     - [[Raiden]]
     - [[Takara Hideyoshi]]
-    - [[Swordsman]]
+    - [[Shinri Nagasugu]]
     - [[Takahashi Junpei]]
     - [[Ishii]]
 - [[Ishii]] helped defeat two

@@ -81,7 +81,7 @@ The bear was among:
 Positions were taken:
 - Raiden engaged directly
 - [[Takara Hideyoshi]] moved aggressively
-- [[Swordsman]] readyied himself but let the the other two fight
+- [[Shinri Nagasugu]] readyied himself but let the the other two fight
 - I stayed back at distance
 
 I drew my **hunting bow** to support if needed.

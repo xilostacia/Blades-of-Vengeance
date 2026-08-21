@@ -16,7 +16,7 @@ An inn in [[Kaido Hana]] where [[Hiro Tanaka]] was staying.
 ## Notable Events
 - Tension occurred when [[Raiden]] pressured the innkeeper about access to Room 5
 - [[Oba]] briefly showed a **pistol**
-- [[Swordsman]] stepped in to calm the situation
+- [[Shinri Nagasugu]] stepped in to calm the situation
 
 ## Rooms
 - **Room 5** — previously occupied by [[Hiro Tanaka]]

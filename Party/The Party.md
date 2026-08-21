@@ -3,7 +3,7 @@ Members:
 - [[Takahashi Junpei]]
 - [[Raiden]]
 - [[Takara Hideyoshi]]
-- [[Swordsman]]
+- [[Shinri Nagasugu]]
   
   
 ## Current Objectives

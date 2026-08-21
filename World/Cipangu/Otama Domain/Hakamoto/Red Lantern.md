@@ -11,5 +11,5 @@ Known for its geisha and entertainment.
 
 ## Observations
 - Chosen as lodging by:
-    - [[Swordsman]]
+    - [[Shinri Nagasugu]]
     - [[Takara Hideyoshi]]

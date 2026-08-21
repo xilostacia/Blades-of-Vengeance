@@ -4,7 +4,7 @@
 # Timeline
 ## Transport to the Shrine
 [[Raiden]] placed both myself and the [[Takeshi|headman]] into a cart and brought us to the shrine.
-[[Swordsman]] accompanied him on foot.
+[[Shinri Nagasugu]] accompanied him on foot.
 [[Takara Hideyoshi]] remained behind to search the house.
 
 ---
@@ -28,7 +28,7 @@ What he did recall:
 We rested for a time at the shrine.
 During this period:
 - [[Raiden]]
-- [[Swordsman]]
+- [[Shinri Nagasugu]]
 returned to the house to investigate further.
 They later returned.
 
@@ -38,7 +38,7 @@ The group discussed what to do next and considered future actions.
 
 ---
 ## Split for the Evening
-[[Raiden]] and [[Swordsman]] dropped:
+[[Raiden]] and [[Shinri Nagasugu]] dropped:
 - myself
 - [[Takara Hideyoshi]]
 at the [[Sunflower Inn]] so we could rest.

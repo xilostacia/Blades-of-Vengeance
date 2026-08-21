@@ -80,7 +80,7 @@ Implied meaning:
 - He may intend to **end his life**
 Before leaving:
 - I gave him the remaining sake
-[[Swordsman]] spoke with him last.
+[[Shinri Nagasugu]] spoke with him last.
 
 ---
 ## Visit to Chiyo

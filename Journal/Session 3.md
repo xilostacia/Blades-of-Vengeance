@@ -19,7 +19,7 @@ After discussion, he paid the agreed reward:
 He appeared reluctant, either expecting failure or not wanting to pay.
 
 ## Incident
-[[Swordsman]] finished Takeshi’s tile game for him.
+[[Shinri Nagasugu]] finished Takeshi’s tile game for him.
 As we left, Takeshi muttered:
 > “fucking ronin”
 
@@ -73,7 +73,7 @@ The innkeeper greeted us:
 ### Tension
 Raiden intimidated Oba while asking about **Room 5**.
 Oba briefly showed a **pistol**.
-[[Swordsman]] stepped in to defuse the situation.
+[[Shinri Nagasugu]] stepped in to defuse the situation.
 A bouncer was present:
 **Name:** [[Ishii]]
 
@@ -113,7 +113,7 @@ Takara (natural 20 history) explained:
 - The book references real creatures
 - Not purely fictional
 
-[[Swordsman]] confirmed:
+[[Shinri Nagasugu]] confirmed:
 > It is more like a **grimoire** than a storybook
 
 ### Vampires
@@ -165,7 +165,7 @@ He became increasingly annoyed before we left.
 
 ---
 ## Reflection
-While heading toward the apothecary, [[Swordsman]] asked my thoughts.
+While heading toward the apothecary, [[Shinri Nagasugu]] asked my thoughts.
 I stated:
 - We are outsiders
 - The headman has no reason to trust us

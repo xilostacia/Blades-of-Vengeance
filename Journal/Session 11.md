@@ -60,14 +60,14 @@ The guards delivered the recovered body to:
 The victim's sister.
 Each party member received:
 - 1 gold piece
-[[Swordsman]] initially refused payment.
+[[Shinri Nagasugu]] initially refused payment.
 [[Raiden]] accepted immediately.
 
 ---
 ## Split Lodging
 ### Red Lantern
 Stayed at:
-- [[Swordsman]]
+- [[Shinri Nagasugu]]
 - [[Takara Hideyoshi]]
 
 ### Sea Turtle
@@ -125,7 +125,7 @@ However:
 
 ---
 ## Negotiation
-[[Swordsman]] negotiated:
+[[Shinri Nagasugu]] negotiated:
 If the party recovered the star-metal:
 - Genji would help them gain access to the wedding
 No promise of a daimyo audience was made.
@@ -152,7 +152,7 @@ Identified as:
 [[Raiden]] repeatedly angered him.
 At one point nearly provoking a deadly response.
 The uncle questioned:
-- Why [[Swordsman]] had no banner
+- Why [[Shinri Nagasugu]] had no banner
 - Why he served no clan
 Swordsman explained his status as a ronin.
 Discussion eventually shifted toward retrieving the star-metal.

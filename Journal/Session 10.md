@@ -5,7 +5,7 @@
 
 ## Toll Bridge
 The party encountered a small bridge guarded by a lone soldier demanding a toll.
-[[Swordsman]] noticed several problems:
+[[Shinri Nagasugu]] noticed several problems:
 - Armor was worn
 - Mannerisms were wrong
 - Did not behave like a proper soldier
@@ -15,7 +15,7 @@ The man eventually allowed the group to cross.
 ## Body Under the Bridge
 After crossing, the group discovered:
 - A naked corpse beneath the bridge
-[[Swordsman]] killed the false guard.
+[[Shinri Nagasugu]] killed the false guard.
 Using the [[Silver Ring]], [[Raiden]] spoke with the dead man.
 Information gained:
 - Learned the victim's name

@@ -206,7 +206,7 @@ It is **definitely from the bear**.
 # Characters Encountered
 - [[Raiden]] — kame
 - [[Takara Hideyoshi]] — kabuki actor
-- [[Swordsman]] — samurai
+- [[Shinri Nagasugu]] — samurai
 - [[Hiko]] — theatre master
 - [[Kairi]] — headman's daughter
 - [[Takeshi]] — headman

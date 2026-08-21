@@ -20,7 +20,7 @@ Being Slain by:
 - [[Takahashi Junpei]]
 - [[Raiden]]
 - [[Takara Hideyoshi]]
-- [[Swordsman]]
+- [[Shinri Nagasugu]]
   
   
 ![[Pasted image 20260312231942.png]]

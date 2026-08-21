@@ -16,7 +16,7 @@ After saying our goodbyes, we returned to the tailor.
 
 ---
 ## Tailor
-[[Raiden]] and [[Swordsman]] collected their finished clothing.
+[[Raiden]] and [[Shinri Nagasugu]] collected their finished clothing.
 
 ---
 ## Visit to Genji
@@ -27,11 +27,11 @@ Genji told us to return the following morning around **10 o'clock**, when we cou
 ## Evening
 We returned to our respective inns.
 Raiden won a game of rock-paper-scissors to decide where everyone would eat.
-There was playful banter between Raiden and [[Captain Tokka]] about his arm wrestling loss, along with discussion of the upcoming wedding.
+There was playful banter between Raiden and Captain [[Tokka]] about his arm wrestling loss, along with discussion of the upcoming wedding.
 
 ---
 ## The Red Lantern
-[[Swordsman]] returned to the [[Red Lantern]].
+[[Shinri Nagasugu]] returned to the [[Red Lantern]].
 He heard music and found a crowd gathered around a geisha performing.
 She appeared to be **[[Sawako]]**, the geisha he had heard about previously.
 Swordsman appeared to know her.
@@ -72,7 +72,7 @@ Received:
 ---
 ## Apothecary
 We visited an apothecary hoping to learn more about occult matters.
-[[Swordsman]] purchased burn ointment.
+[[Shinri Nagasugu]] purchased burn ointment.
 He divided it between us:
 - 3 for Raiden
 - 3 for me
@@ -107,7 +107,7 @@ We showed him the ghost book and explained everything involving the vampire and 
 
 ---
 ## The Pipe
-The wizard handed [[Swordsman]] a pipe.
+The wizard handed [[Shinri Nagasugu]] a pipe.
 He passed it to me without using it.
 I smoked it before handing it back.
 Raiden also used it.
@@ -133,7 +133,7 @@ He also explained:
 
 ---
 ## The Black Box
-[[Swordsman]] revealed the black lacquered box.
+[[Shinri Nagasugu]] revealed the black lacquered box.
 The wizard examined it.
 Raiden asked the being inside whether it could trap the ghost.
 The genie responded with the same threats as before.
@@ -187,7 +187,7 @@ Genji also noted:
 
 ---
 ## Swordsman's Reaction
-Upon seeing those from the Nakata Domain, [[Swordsman]] became visibly tense.
+Upon seeing those from the Nakata Domain, [[Shinri Nagasugu]] became visibly tense.
 Raiden asked if he was alright.
 He replied:
 > "I'm fine."

@@ -66,7 +66,7 @@ We pursued.
 
 ---
 ## Final Room
-The [[Swordsman]] located a **small coffin** in a back room.
+The [[Shinri Nagasugu]] located a **small coffin** in a back room.
 He called for [[Takara Hideyoshi]] to use the **stake** he had created.
 Takara drove the stake into her with the thing he made.
 Kairi was **killed permanently**.

@@ -59,7 +59,7 @@ Claimed effect:
 ---
 ### Swordsman’s Item
 
-[[Swordsman]] found:
+[[Shinri Nagasugu]] found:
 - A black lacquered box
 - Whispered to him
 
@@ -79,7 +79,7 @@ Raiden traded:
 - Silver mirror
 
 For the kitsune tail.
-[[Swordsman]] purchased:
+[[Shinri Nagasugu]] purchased:
 - The black box
 - The rope bundle
 
